@@ -1,0 +1,26 @@
+{
+  "name": "unreal-mcp-setup",
+  "version": "0.1.0",
+  "description": "One-command setup for Unreal Engine MCP (Model Context Protocol) in any UE 5.8+ project. Enables the required engine plugins in your .uproject and writes MCP client configs (Claude Code, Cursor, VS Code, Gemini, Codex).",
+  "bin": {
+    "unreal-mcp-setup": "bin/cli.js"
+  },
+  "type": "commonjs",
+  "files": [
+    "bin",
+    "README.md"
+  ],
+  "keywords": [
+    "unreal",
+    "unreal-engine",
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "cursor",
+    "ai"
+  ],
+  "engines": {
+    "node": ">=16"
+  },
+  "license": "MIT"
+}
