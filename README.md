@@ -22,7 +22,7 @@ Other ways:
 
 ```bash
 # Run straight from GitHub (before it's published to npm)
-npx github:YOUR_USER/mcp-unreal
+npx github:artholodkov/mcp-unreal
 
 # Point it at a project explicitly
 npx unreal-mcp-setup C:/Work/find-me
